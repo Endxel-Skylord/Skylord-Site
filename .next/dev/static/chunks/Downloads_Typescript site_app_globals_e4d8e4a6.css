@@ -1,0 +1,12 @@
+/* [project]/Downloads/Typescript site/app/globals.css [app-client] (css) */
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+/*# sourceMappingURL=Downloads_Typescript%20site_app_globals_e4d8e4a6.css.map*/

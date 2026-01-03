@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/gijs/Downloads/Typescript%20site/app/page.tsx"],"sourcesContent":["export default function HomePage() {\r\nreturn (\r\n<section className=\"flex flex-col items-center text-center py-24 px-6\">\r\n<img src=\"/pictures/logo.png\" className=\"w-40 mb-6\" />\r\n<h1 className=\"text-5xl font-bold text-blue-400\">Skylord</h1>\r\n<p className=\"mt-4 text-xl text-slate-300\">\r\nThe only Skyblock server you'll ever need\r\n</p>\r\n<a\r\nhref=\"/store\"\r\nclassName=\"mt-8 bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-semibold\"\r\n>\r\nVisit Store\r\n</a>\r\n</section>\r\n);\r\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACxB,qBACA,+QAAC;QAAQ,WAAU;;0BACnB,+QAAC;gBAAI,KAAI;gBAAqB,WAAU;;;;;;0BACxC,+QAAC;gBAAG,WAAU;0BAAmC;;;;;;0BACjD,+QAAC;gBAAE,WAAU;0BAA8B;;;;;;0BAG3C,+QAAC;gBACD,MAAK;gBACL,WAAU;0BACT;;;;;;;;;;;;AAKD"}}]
+}
